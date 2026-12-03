@@ -12,5 +12,5 @@ Regeln:
 - Reines HTML und CSS, keine Skripte, keine fremden Schriften, keine Cookies, keine Zähler. Die Seiten laden nichts von anderen Servern.
 - Die Datenschutzerklärung jeder App hat ihre Quelle im App-Repo (CATHY: `docs/datenschutz.md`). Ändert sich dort etwas, wird die Seite hier nachgezogen, mit neuem Datum.
 - Gelb markierte Platzhalter (`placeholder`) vor dem Veröffentlichen ersetzen: Name und Kontaktadresse.
-- Logos aus den App-Repos bzw. `mawalk_app_tools/assets/family.svg`.
+- Logos aus den App-Repos (vorerst nur CATHY).
 - `.nojekyll`: GitHub Pages liefert die Dateien unverändert aus.
