@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <!-- Cathy-Logo für das README: Launcher-Symbol auf dunklem Grund. Pfade unverändert aus
+       app/src/main/res/drawable/ic_launcher_foreground.xml (Norm documentation.md, „Logo“). -->
+  <rect width="108" height="108" rx="24" fill="#11131C"/>
+  <!-- C-förmiger Kopf -->
+  <path d="M75.42,44.76 A23.1,23.1 0 1,0 75.42,69.12" stroke="#D3233A" stroke-width="7.56" stroke-linecap="round" fill="none"/>
+  <!-- Ohren -->
+  <path d="M35.52,40.98 L36.36,25.86 L47.28,35.1 Z" fill="#D3233A"/>
+  <path d="M59.88,34.26 L69.12,24.18 L70.8,39.3 Z" fill="#D3233A"/>
+  <!-- Augen -->
+  <path d="M43.92,54.42 a2.52,3.78 0 1,0 5.04,0 a2.52,3.78 0 1,0 -5.04,0 Z" fill="#FFFFFF"/>
+  <path d="M57.36,54.42 a2.52,3.78 0 1,0 5.04,0 a2.52,3.78 0 1,0 -5.04,0 Z" fill="#FFFFFF"/>
+  <!-- Nase -->
+  <path d="M50.64,61.98 L55.68,61.98 L53.16,64.92 Z" fill="#FFFFFF"/>
+  <!-- +1-Zähler in der Öffnung des C -->
+  <path d="M69,57 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0 Z" fill="#D3233A" stroke="#11131C" stroke-width="1.6"/>
+  <path d="M72.0,57.0 L76.6,57.0 M74.3,54.7 L74.3,59.3" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+  <path d="M78.7,54.5 L80.3,53.1 L80.3,60.9" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

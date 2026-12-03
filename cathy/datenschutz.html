@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CATHY – Datenschutz</title>
+  <meta name="description" content="Datenschutzerklärung der Android-App CATHY / Privacy policy of the Android app CATHY">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" href="../assets/logos/cathy.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/logos/cathy.svg" alt="" width="36" height="36">CATHY</a>
+      <nav class="lang" aria-label="Sprache / Language"><a href="#deutsch">Deutsch</a> · <a href="#english">English</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <!-- Quelle: CATHY/docs/datenschutz.md – bei Änderungen beide Stellen nachziehen -->
+    <section id="deutsch" lang="de">
+      <h1>CATHY – Datenschutzerklärung</h1>
+      <p class="meta">Stand: 01.12.2026 (CATHY 0.20.3.0)</p>
+
+      <h2>Verantwortlich</h2>
+      <p><span class="placeholder">[Name]</span>, <span class="placeholder">[Kontakt: E-Mail-Adresse]</span></p>
+
+      <h2>Kurz gesagt</h2>
+      <div class="summary"><ul>
+        <li>CATHY hat <strong>kein Konto, keinen eigenen Server, keine Werbung und keine Analyse- oder Absturzdienste</strong>.</li>
+        <li>Deine Daten (Decks, Sammlungen, Spielverlauf, Spielgruppen, Einstellungen) liegen <strong>nur auf deinem Gerät</strong>.</li>
+        <li>CATHY gibt <strong>keine Daten an Dritte weiter</strong> und verkauft nichts.</li>
+      </ul></div>
+
+      <h2>Welche Daten liegen auf dem Gerät?</h2>
+      <ul>
+        <li>Decks, eigene Regeln, Deck-Entwürfe, Einkaufsliste</li>
+        <li>Sammlungen mit Kaufpreis, Zustand und Notizen</li>
+        <li>Spielverlauf und Spielstand, dein Spielername und die Namen deiner Mitspieler (Spielgruppen)</li>
+        <li>Einstellungen, Kartenbilder und Kartennamen als Zwischenspeicher</li>
+        <li>ein Absturzprotokoll, falls CATHY abstürzt. Es bleibt auf dem Gerät und wird nur geteilt, wenn du es selbst über „Teilen“ verschickst.</li>
+      </ul>
+      <p>Diese Daten verlassen das Gerät nur in den unten genannten Fällen.</p>
+
+      <h2>Was geht ins Netz?</h2>
+      <p>CATHY verbindet sich nur verschlüsselt (HTTPS) und nur mit diesen Diensten:</p>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Dienst</th><th>Was wird gesendet</th><th>Wann</th></tr></thead>
+        <tbody>
+          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>Kartennamen, Set, Sammlernummer, Kartensprache; Abruf von Kartendaten, Preisen und Bildern</td><td>beim Import, Suchen, Scannen, Preise holen und Anzeigen von Kartenbildern</td></tr>
+          <tr><td>GitHub (raw.githubusercontent.com)</td><td>reiner Abruf der Regeldatei für neue Kartensets, ohne Kennung</td><td>nur, wenn du „Regeln aktualisieren“ antippst</td></tr>
+          <tr><td>ManaBox (manabox.app), Archidekt (archidekt.com)</td><td>Abruf eines Decks, dessen Link du einfügst</td><td>nur beim Import eines solchen Links</td></tr>
+        </tbody>
+      </table></div>
+      <p>Dein Spielername und die Namen deiner Mitspieler werden dabei <strong>nie</strong> gesendet. Die Dienste sehen wie jede Webseite deine IP-Adresse und den Zeitpunkt des Abrufs.</p>
+      <p>Der Knopf „Cardmarket“ in der Einkaufsliste öffnet cardmarket.com in deinem Browser mit dem Kartennamen in der Adresse. CATHY selbst ruft dort nichts ab; es gelten die Bedingungen von Cardmarket.</p>
+
+      <h2>Kamera und Texterkennung</h2>
+      <p>Der Sammlungs-Scanner und „Feld scannen“ nutzen die Kamera, nachdem Android dich um Erlaubnis gefragt hat. Bilder werden <strong>nicht gespeichert und nicht gesendet</strong>. Die Texterkennung (Google ML Kit) läuft auf dem Gerät. ML Kit kann dabei allgemeine Nutzungsdaten (zum Beispiel Gerätetyp, App-Paket, Laufzeiten) an Google senden, aber keine Kamerabilder und keinen erkannten Text. Wenn du den Scanner nicht verwendest, entfällt das.</p>
+
+      <h2>Teilen und Sicherung</h2>
+      <ul>
+        <li><strong>Teilen:</strong> Wenn du eine Liste, eine Freigabe oder ein Spielbild teilst, gibst du die Datei selbst an eine andere App weiter (zum Beispiel einen Messenger). Freigaben enthalten deinen Spielernamen und eine zufällige Geräte-Kennung, Spielbilder die Namen der Mitspieler.</li>
+        <li><strong>Eigene Sicherung:</strong> „Sicherung als Datei“ speichert eine ZIP-Datei an einem Ort, den du wählst.</li>
+        <li><strong>Android-Sicherung:</strong> Ist die Sicherung deines Geräts eingeschaltet, sichert Android die App-Daten (ohne Kartenbilder, Zwischenspeicher und Absturzprotokoll) in deinem Google-Konto. Das steuerst du in den Android-Einstellungen.</li>
+      </ul>
+
+      <h2>Berechtigungen</h2>
+      <ul>
+        <li><strong>Internet:</strong> für die oben genannten Abrufe</li>
+        <li><strong>Kamera:</strong> für Scanner und „Feld scannen“, nur nach deiner Zustimmung</li>
+        <li><strong>Vibration:</strong> für die Zug-Erinnerung</li>
+      </ul>
+
+      <h2>Deine Rechte</h2>
+      <p>Alle Daten liegen bei dir. Du kannst sie jederzeit in der App löschen oder die App deinstallieren; dann löscht Android die App-Daten. Bei Fragen zu deinen Daten wende dich an die oben genannte Kontaktadresse.</p>
+
+      <h2>Änderungen</h2>
+      <p>Ändert sich etwas an dieser Erklärung, steht die neue Fassung hier mit neuem Datum.</p>
+    </section>
+
+    <hr>
+
+    <section id="english" lang="en">
+      <h1>CATHY – Privacy policy</h1>
+      <p class="meta">Last updated: 01.12.2026 (CATHY 0.20.3.0)</p>
+
+      <h2>Controller</h2>
+      <p><span class="placeholder">[Name]</span>, <span class="placeholder">[Contact: e-mail address]</span></p>
+
+      <h2>In short</h2>
+      <div class="summary"><ul>
+        <li>CATHY has <strong>no account, no server of its own, no ads and no analytics or crash reporting services</strong>.</li>
+        <li>Your data (decks, collections, game history, playgroups, settings) stays <strong>on your device only</strong>.</li>
+        <li>CATHY <strong>does not share data with third parties</strong> and sells nothing.</li>
+      </ul></div>
+
+      <h2>What is stored on the device?</h2>
+      <ul>
+        <li>decks, your own rules, deck drafts, shopping list</li>
+        <li>collections with purchase price, condition and notes</li>
+        <li>game history and current game, your player name and the names of the people you play with (playgroups)</li>
+        <li>settings, cached card images and card names</li>
+        <li>a crash log if CATHY crashes. It stays on the device and is only shared if you send it yourself via “Share”.</li>
+      </ul>
+      <p>This data leaves the device only in the cases listed below.</p>
+
+      <h2>What goes over the network?</h2>
+      <p>CATHY only uses encrypted connections (HTTPS), and only to these services:</p>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Service</th><th>What is sent</th><th>When</th></tr></thead>
+        <tbody>
+          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>card names, set, collector number, card language; requests for card data, prices and images</td><td>when importing, searching, scanning, getting prices and showing card images</td></tr>
+          <tr><td>GitHub (raw.githubusercontent.com)</td><td>plain download of the rules file for new card sets, without any identifier</td><td>only when you tap “Update rules”</td></tr>
+          <tr><td>ManaBox (manabox.app), Archidekt (archidekt.com)</td><td>download of a deck whose link you paste</td><td>only when importing such a link</td></tr>
+        </tbody>
+      </table></div>
+      <p>Your player name and the names of the people you play with are <strong>never</strong> sent. Like any website, these services see your IP address and the time of the request.</p>
+      <p>The “Cardmarket” button in the shopping list opens cardmarket.com in your browser with the card name in the address. CATHY itself requests nothing there; Cardmarket's terms apply.</p>
+
+      <h2>Camera and text recognition</h2>
+      <p>The collection scanner and “Scan field” use the camera after Android has asked for your permission. Images are <strong>neither stored nor sent</strong>. Text recognition (Google ML Kit) runs on the device. ML Kit may send general usage data (for example device type, app package, run times) to Google, but no camera images and no recognized text. If you don't use the scanner, this does not happen.</p>
+
+      <h2>Sharing and backup</h2>
+      <ul>
+        <li><strong>Sharing:</strong> When you share a list, a share file or a game image, you pass the file to another app yourself (for example a messenger). Share files contain your player name and a random device ID; game images contain the names of the other players.</li>
+        <li><strong>Your own backup:</strong> “Backup as file” saves a ZIP file to a place you choose.</li>
+        <li><strong>Android backup:</strong> If your device backup is turned on, Android backs up the app data (without card images, caches and crash log) to your Google account. You control this in the Android settings.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>Internet:</strong> for the requests listed above</li>
+        <li><strong>Camera:</strong> for the scanner and “Scan field”, only with your consent</li>
+        <li><strong>Vibration:</strong> for the turn reminder</li>
+      </ul>
+
+      <h2>Your rights</h2>
+      <p>All data is yours. You can delete it in the app at any time or uninstall the app; Android then deletes the app data. For questions about your data, contact the address above.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted here with a new date.</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../">← mawalk Apps</a>
+      <span>Diese Seite setzt keine Cookies. / This page sets no cookies.</span>
+    </div>
+  </footer>
+</body>
+</html>
