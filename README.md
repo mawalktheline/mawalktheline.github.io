@@ -4,13 +4,13 @@
 
 | Seite | Adresse |
 |---|---|
-| Übersicht (Deutsch / Englisch) | `/` und `/en.html` |
+| Übersicht (Deutsch / Englisch) | `https://mawalk.app/` und `/en.html` |
 | CATHY – Datenschutz (Deutsch und Englisch) | `/cathy/datenschutz.html` (englisch: `#english`) |
 
 Regeln:
 
 - Reines HTML und CSS, keine Skripte, keine fremden Schriften, keine Cookies, keine Zähler. Die Seiten laden nichts von anderen Servern.
 - Die Datenschutzerklärung jeder App hat ihre Quelle im App-Repo (CATHY: `docs/datenschutz.md`). Ändert sich dort etwas, wird die Seite hier nachgezogen, mit neuem Datum.
-- Gelb markierte Platzhalter (`placeholder`) vor dem Veröffentlichen ersetzen: Name und Kontaktadresse.
+- Verantwortlich und Kontakt: Maurice Walke, `cathy@mawalk.app` (Weiterleitung über ImprovMX).
 - Logos aus den App-Repos (vorerst nur CATHY).
 - `.nojekyll`: GitHub Pages liefert die Dateien unverändert aus.
