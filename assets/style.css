@@ -39,7 +39,7 @@ a:hover { text-decoration-thickness: 2px; }
 .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
 
 /* Kopf */
-header.site { position: sticky; top: 0; z-index: 2; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.site { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 900; letter-spacing: 3px; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; }
