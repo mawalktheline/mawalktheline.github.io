@@ -6,6 +6,7 @@
 |---|---|
 | Übersicht (Deutsch / Englisch) | `https://mawalk.app/` und `/en.html` |
 | CATHY – Datenschutz (Deutsch und Englisch) | `/cathy/datenschutz.html` (englisch: `#english`) |
+| CATHY – Freigabe öffnen (Deutsch und Englisch) | `/cathy/` (Ziel des Links in CATHY-Freigaben ab 0.21.4.0; englisch: `#english`) |
 
 Regeln:
 

@@ -20,7 +20,7 @@
     <!-- Quelle: CATHY/docs/datenschutz.md – bei Änderungen beide Stellen nachziehen -->
     <section id="deutsch" lang="de">
       <h1>CATHY – Datenschutzerklärung</h1>
-      <p class="meta">Stand: 04.12.2026 (CATHY 0.20.21.0)</p>
+      <p class="meta">Stand: 07.12.2026 (CATHY 0.21.13.0)</p>
 
       <h2>Verantwortlich</h2>
       <p>Maurice Walke, <a href="mailto:cathy@mawalk.app">cathy@mawalk.app</a></p>
@@ -37,6 +37,7 @@
         <li>Decks, eigene Regeln, Deck-Entwürfe, Einkaufsliste</li>
         <li>Sammlungen mit Kaufpreis, Zustand und Notizen</li>
         <li>Spielverlauf und Spielstand, dein Spielername und die Namen deiner Mitspieler (Spielgruppen)</li>
+        <li>deine Freundesliste (Namen und was du mit wem teilst) und Freigaben, die du von Freunden übernommen hast</li>
         <li>Einstellungen, Kartenbilder und Kartennamen als Zwischenspeicher</li>
         <li>ein Absturzprotokoll, falls CATHY abstürzt. Es bleibt auf dem Gerät und wird nur geteilt, wenn du es selbst über „Teilen“ verschickst.</li>
       </ul>
@@ -47,7 +48,7 @@
       <div class="table-scroll"><table>
         <thead><tr><th>Dienst</th><th>Was wird gesendet</th><th>Wann</th></tr></thead>
         <tbody>
-          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>Kartennamen, Set, Sammlernummer, Kartensprache; Abruf von Kartendaten, Preisen und Bildern</td><td>beim Import, Suchen, Scannen, Preise holen und Anzeigen von Kartenbildern</td></tr>
+          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>Kartennamen, Set, Sammlernummer, Kartensprache; Abruf von Kartendaten, Preisen und Bildern</td><td>beim Import, Suchen, Scannen, Preise holen und Anzeigen von Kartenbildern; außerdem von selbst im Hintergrund: beim Öffnen eines Decks und in der großen Lebensanzeige (fehlende Künstlerangaben zu Kartenbildern, nur wenn Bilder an sind) sowie für Kartendaten deiner Sammlung (z. B. gedruckte Kartennamen) und fehlende Regeltexte von Karten, die du ohne Internet aus einer Freigabe übernommen hast</td></tr>
           <tr><td>GitHub (raw.githubusercontent.com)</td><td>reiner Abruf der Regeldatei für neue Kartensets, ohne Kennung</td><td>nur, wenn du „Regeln aktualisieren“ antippst</td></tr>
           <tr><td>ManaBox (manabox.app), Archidekt (archidekt.com)</td><td>Abruf eines Decks, dessen Link du einfügst</td><td>nur beim Import eines solchen Links</td></tr>
         </tbody>
@@ -63,9 +64,11 @@
 
       <h2>Teilen und Sicherung</h2>
       <ul>
-        <li><strong>Teilen:</strong> Wenn du eine Liste, eine Freigabe oder ein Spielbild teilst, gibst du die Datei selbst an eine andere App weiter (zum Beispiel einen Messenger). Freigaben enthalten deinen Spielernamen und eine zufällige Geräte-Kennung, Spielbilder die Namen der Mitspieler.</li>
+        <li><strong>Teilen:</strong> Wenn du eine Liste, eine Freigabe oder ein Spielbild teilst, gibst du die Datei selbst an eine andere App weiter (zum Beispiel einen Messenger). Freigaben enthalten deinen Spielernamen, eine zufällige Geräte-Kennung, den Zeitpunkt, die Namen der von dir gewählten Decks und Sammlungen und deren Karten (Name, Anzahl, Druckangaben wie Set, Nummer, Sprache und Foil; bei Decks die Deckliste), je nach deiner Wahl Marktpreise, Deck-Wertung und Bracket, Tags sowie Tauschbar und Zustand, und ein eventuelles Ablaufdatum – aber nie Kaufpreise, Notizen, die Datumsangaben deiner Karten oder den Spielverlauf. Spielbilder enthalten die Namen der Mitspieler.</li>
+        <li><strong>Freunde &amp; Freigaben:</strong> Du legst selbst eine Freundesliste an und wählst je Freund, welche Decks und Sammlungen er sehen darf. CATHY baut daraus eine Datei, die du selbst verschickst; es gibt keinen Server dazwischen. Darin stehen dein Spielername, eine zufällige Kennung, die Karten, je nach deiner Wahl Marktpreise, Deck-Wertung, Tags sowie Tauschbar und Zustand – <strong>nie</strong> Kaufpreise oder Notizen. Ein gewählter Ablauf lässt CATHY die Freigabe beim Freund danach ausblenden und löschen. Zurückholen lässt sich eine verschickte Datei aber nicht: Sie bleibt beim Freund (zum Beispiel im Messenger) und ist lesbar.</li>
+        <li><strong>Freigaben von Freunden:</strong> Öffnest du eine Freigabe, die dir jemand geschickt hat, speichert CATHY ihren Inhalt nur auf deinem Gerät. Du kannst sie jederzeit entfernen; nach dem Ablaufdatum blendet CATHY sie aus und löscht sie.</li>
         <li><strong>Eigene Sicherung:</strong> „Sicherung als Datei“ speichert eine ZIP-Datei an einem Ort, den du wählst.</li>
-        <li><strong>Android-Sicherung:</strong> Ist die Sicherung deines Geräts eingeschaltet, sichert Android die App-Daten (ohne Kartenbilder, Zwischenspeicher und Absturzprotokoll) in deinem Google-Konto. Das steuerst du in den Android-Einstellungen.</li>
+        <li><strong>Android-Sicherung:</strong> Ist die Sicherung deines Geräts eingeschaltet, sichert Android die App-Daten (ohne Kartenbilder, Zwischenspeicher und Absturzprotokoll) in deinem Google-Konto – dazu gehören auch die Namen deiner Mitspieler und Freunde und übernommene Freigaben. Das steuerst du in den Android-Einstellungen.</li>
       </ul>
 
       <h2>Berechtigungen</h2>
@@ -86,7 +89,7 @@
 
     <section id="english" lang="en">
       <h1>CATHY – Privacy policy</h1>
-      <p class="meta">Last updated: 04.12.2026 (CATHY 0.20.21.0)</p>
+      <p class="meta">Last updated: 07.12.2026 (CATHY 0.21.13.0)</p>
 
       <h2>Controller</h2>
       <p>Maurice Walke, <a href="mailto:cathy@mawalk.app">cathy@mawalk.app</a></p>
@@ -103,6 +106,7 @@
         <li>decks, your own rules, deck drafts, shopping list</li>
         <li>collections with purchase price, condition and notes</li>
         <li>game history and current game, your player name and the names of the people you play with (playgroups)</li>
+        <li>your friends list (names and what you share with whom) and shares you have accepted from friends</li>
         <li>settings, cached card images and card names</li>
         <li>a crash log if CATHY crashes. It stays on the device and is only shared if you send it yourself via “Share”.</li>
       </ul>
@@ -113,7 +117,7 @@
       <div class="table-scroll"><table>
         <thead><tr><th>Service</th><th>What is sent</th><th>When</th></tr></thead>
         <tbody>
-          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>card names, set, collector number, card language; requests for card data, prices and images</td><td>when importing, searching, scanning, getting prices and showing card images</td></tr>
+          <tr><td>Scryfall (api.scryfall.com, cards.scryfall.io)</td><td>card names, set, collector number, card language; requests for card data, prices and images</td><td>when importing, searching, scanning, getting prices and showing card images; also automatically in the background: when opening a deck and in the large life display (missing artist credits for card images, only while images are on) and for card data of your collection (e.g. printed card names) and missing rules texts of cards you took over from a share without internet</td></tr>
           <tr><td>GitHub (raw.githubusercontent.com)</td><td>plain download of the rules file for new card sets, without any identifier</td><td>only when you tap “Update rules”</td></tr>
           <tr><td>ManaBox (manabox.app), Archidekt (archidekt.com)</td><td>download of a deck whose link you paste</td><td>only when importing such a link</td></tr>
         </tbody>
@@ -129,9 +133,11 @@
 
       <h2>Sharing and backup</h2>
       <ul>
-        <li><strong>Sharing:</strong> When you share a list, a share file or a game image, you pass the file to another app yourself (for example a messenger). Share files contain your player name and a random device ID; game images contain the names of the other players.</li>
+        <li><strong>Sharing:</strong> When you share a list, a share file or a game image, you pass the file to another app yourself (for example a messenger). Share files contain your player name, a random device ID, the time, the names of the decks and collections you chose and their cards (name, count, print details such as set, number, language and foil; for decks the deck list), depending on your choice market prices, deck rating and bracket, tags, and tradeable and condition, and an expiry date if you set one – but never purchase prices, notes, the dates of your cards or game history. Game images contain the names of the other players.</li>
+        <li><strong>Friends &amp; sharing:</strong> You create a friends list yourself and choose for each friend which decks and collections they may see. CATHY turns this into a file that you send yourself; there is no server in between. It contains your player name, a random ID, the cards and, depending on your choice, market prices, deck rating, tags, and tradeable and condition – <strong>never</strong> purchase prices or notes. If you choose an expiry, CATHY hides and deletes the share on your friend's phone afterwards. A file you have sent cannot be called back, though: it stays with your friend (for example in the messenger) and can be read.</li>
+        <li><strong>Shares from friends:</strong> When you open a share file someone sent you, CATHY stores its content on your device only. You can remove it at any time; after its expiry date CATHY hides and deletes it.</li>
         <li><strong>Your own backup:</strong> “Backup as file” saves a ZIP file to a place you choose.</li>
-        <li><strong>Android backup:</strong> If your device backup is turned on, Android backs up the app data (without card images, caches and crash log) to your Google account. You control this in the Android settings.</li>
+        <li><strong>Android backup:</strong> If your device backup is turned on, Android backs up the app data (without card images, caches and crash log) to your Google account – including the names of the people you play with, your friends and accepted shares. You control this in the Android settings.</li>
       </ul>
 
       <h2>Permissions</h2>
